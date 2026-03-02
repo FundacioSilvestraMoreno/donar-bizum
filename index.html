@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Donar por Bizum</title>
+  <meta name="description" content="Página simple para donar por Bizum mediante widget." />
+  <style>
+    :root { color-scheme: light; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.4;
+      background: #f6f7f9;
+      color: #111;
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,.08);
+      padding: 18px 16px 16px;
+    }
+    header {
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 1.25rem;
+      margin: 0 0 8px;
+    }
+    p {
+      margin: 0 0 10px;
+      color: #333;
+    }
+    .hint {
+      font-size: .95rem;
+      color: #555;
+    }
+    .widget {
+      display: grid;
+      place-items: center;
+      padding: 8px 0 2px;
+    }
+    /* Make iframe responsive while keeping sensible max size */
+    .iframe-box {
+      width: min(420px, 100%);
+      aspect-ratio: 273 / 418;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #fff;
+      border: 1px solid rgba(0,0,0,.08);
+    }
+    .iframe-box iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+    footer {
+      margin-top: 12px;
+      font-size: .85rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Donar por Bizum</h1>
+      <p class="hint">Si estás en un stand, puedes escanear el QR que apunte a esta página para abrir el widget y completar el donativo.</p>
+    </header>
+
+    <main class="card">
+      <div class="widget">
+        <div class="iframe-box">
+          <iframe
+            id="bizum.help"
+            title="Mejora la calidad de vida de las personas con diagnóstico de Salud Mental"
+            src="https://bizum.help/widget/mejora-la-calidad-de-vida-de-las-personas-con-diagnostico-de-salud-mental"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allow="clipboard-read; clipboard-write"
+          ></iframe>
+        </div>
+      </div>
+
+      <footer>
+        Si el widget no carga, revisa tu conexión o prueba con otro navegador.
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
